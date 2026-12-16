@@ -1,0 +1,5 @@
+- `local/modules/custom.complexproperty/include.php` — подключение и автозагрузка классов модуля
+- `local/modules/custom.complexproperty/install/index.php` — установка и регистрация модуля, подключение события регистрации типа свойства
+- `local/modules/custom.complexproperty/install/version.php` — версия модуля
+- `local/modules/custom.complexproperty/lib/CIBlockPropertyComplex.php` — реализация комплексного свойства инфоблока с поддержкой вложенных полей: строка, текст, HTML-редактор, дата, файл и привязка к элементу
+- Дополнительное задание: комплексное свойство для пользовательских полей пока не реализовано. Планируется добавить в ближайшее время.
